@@ -1,0 +1,75 @@
+{
+  "base_url": "https://uom.caac.gov.cn",
+  "endpoints": {
+    "captcha": "/api/captcha/anon/captchaImage",
+    "sms": "/api/home/anon/sendSmsCode",
+    "login": "/api/home/anon/login",
+    "user_info": "/api/persionalInformation/getPersonalInformationDetail",
+    "ticket": "/api/common/esauth/auth/ticket/YXXT",
+    "apply": "/oapi/pub/planInfo",
+    "query_list": "/oapi/pub/planInfo/list",
+    "driver_list": "/oapi/pub/driverInfo/list",
+    "uav_list": "/oapi/pub/uavInfo/list",
+    "space_list": "/oapi/pub/myspace/list"
+  },
+  "headers_template": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 14; 22041216C Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.86 Mobile Safari/537.36 AgentWeb/5.0.0  UCBrowser/11.6.4.950",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Accept-Encoding": "gzip, deflate, br, zstd",
+    "X-Requested-With": "com.lianyi.uavproject",
+    "Origin": "https://uom.caac.gov.cn",
+    "Sec-Fetch-Site": "same-origin",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Dest": "empty",
+    "sec-ch-ua": "\"Chromium\";v=\"130\", \"Android WebView\";v=\"130\", \"Not?A_Brand\";v=\"99\"",
+    "sec-ch-ua-mobile": "?1",
+    "sec-ch-ua-platform": "\"Android\"",
+    "deviceType": "PHONE",
+    "versionName": "1.4.3",
+    "requestSource": "Android"
+  },
+  "apply_template": {
+    "planType": "11",
+    "taskType": "8",
+    "optType": " ",
+    "flyType": " ",
+    "spcTop": 120,
+    "spcBottom": 0,
+    "spaces": [
+      {
+        "spcBottom": 0,
+        "spcTop": 120,
+        "validSts": "1"
+      }
+    ],
+    "uavs": [],
+    "drivers": [],
+    "takeoffs": [],
+    "files": [],
+    "planAirports": [],
+    "remarkQjbj": "",
+    "remarkYjcz": "",
+    "remarkTsxq": "",
+    "remarkTdjn": "",
+    "remarkFxhx": "",
+    "remarkZhkz": "",
+    "remarkEcld": "",
+    "remarkQtxx": ""
+  },
+  "default_date_offset_days": 2,
+  "default_time_begin": "08:00",
+  "default_time_end": "20:00",
+  "network": {
+    "timeout": 10,
+    "max_retries": 3,
+    "retry_delay": 1.0,
+    "verify_ssl": false
+  },
+  "logging": {
+    "level": "INFO",
+    "retention_days": 30,
+    "max_bytes": 10485760,
+    "backup_count": 5
+  }
+}
